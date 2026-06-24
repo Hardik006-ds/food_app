@@ -78,9 +78,8 @@ style={styles.custom}
 
 <TouchableOpacity
 
-onPress={()=>removeFromCart(index)}
+onPress={()=>removeFromCart(index)}>
 
->
 
 <Text style={styles.button}>
 -
